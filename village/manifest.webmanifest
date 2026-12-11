@@ -1,0 +1,26 @@
+{
+  "name": "부기와 부기마을",
+  "short_name": "부기마을",
+  "description": "○○중학교 부기와 함께하는 3D 마을",
+  "lang": "ko",
+  "start_url": "./?app=1",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#BFE6F5",
+  "theme_color": "#FFE3B8",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
