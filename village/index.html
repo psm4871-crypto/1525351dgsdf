@@ -319,7 +319,7 @@ const SAMPLE_MEALS={label:'예시 식단 · 2025년 3월 (학교 홈페이지에
 const IB={ // IB 학습자상 10가지 (IBO 학습자상 정의를 우리말로 풀어 씀)
 inquirer:['ib_inquirer','탐구하는 사람','호기심을 키우고 탐구와 조사에 필요한 기능을 길러요. 혼자서도, 다른 사람과 함께도 배울 줄 알고, 배움에 대한 열정을 평생 이어 가요.'],
 knowledgeable:['ib_knowledgeable','지식이 풍부한 사람','여러 학문 분야를 넘나들며 개념을 깊이 이해하고 활용해요. 우리 지역과 세계에 의미 있는 문제와 생각에 관심을 갖고 참여해요.'],
-thinker:['ib_thinker','사고하는 사람','비판적이고 창의적으로 생각하는 기능을 써서 복잡한 문제를 분석하고 책임 있게 행동해요. 스스로 앞장서서 근거 있고 윤리적인 결정을 내려요.'],
+thinker:['ib_thinker','생각하는 사람','비판적이고 창의적으로 생각하는 기능을 써서 복잡한 문제를 분석하고 책임 있게 행동해요. 스스로 앞장서서 근거 있고 윤리적인 결정을 내려요.'],
 communicator:['ib_communicator','소통하는 사람','한 가지 이상의 언어와 다양한 방법으로 자신 있고 창의적으로 표현해요. 다른 사람과 집단의 관점을 귀 기울여 들으며 효과적으로 협력해요.'],
 principled:['ib_principled','원칙을 지키는 사람','정직하고 성실하게 행동하며 공정함과 정의를 소중히 여겨요. 모든 사람의 존엄과 권리를 존중하고, 내 행동과 그 결과에 책임을 져요.'],
 openminded:['ib_openminded','열린 마음을 가진 사람','나의 문화와 개인사를 비판적으로 소중히 여기는 동시에 다른 사람의 가치와 전통도 존중해요. 다양한 관점을 찾아 평가하고, 그 경험을 통해 성장하려 해요.'],
@@ -2544,7 +2544,7 @@ const FORT=room('fortune',{w:13,d:9,wall:'#3E2A66',floor:'#2E2050',bg:'#140C24',
   const IBP={
    inquirer:['탐구하는 사람','Inquirers','#E4EFFA','궁금한 건 못 참는 질문 대장! 스스로 질문을 만들고 끝까지 찾아보는 힘이 있어요.',['“왜?”라는 질문으로 배움을 시작해요','혼자서도 자료를 찾아 탐구해요','배우는 과정 자체를 즐겨요'],'궁금했던 것을 질문 노트에 모아 두고, 한 주에 하나씩 답을 찾아 보세요.'],
    knowledgeable:['지식이 풍부한 사람','Knowledgeable','#FDF1CC','여러 과목에서 배운 것을 서로 연결하는 지식 탐험가예요.',['한 분야를 깊이 파고들어요','배운 것을 다른 과목과 연결해요','우리 지역과 세계의 문제에 관심이 많아요'],'오늘 배운 내용 하나를 다른 과목과 연결해 한 줄로 적어 보세요.'],
-   thinker:['사고하는 사람','Thinkers','#EEE6F8','근거를 따지고 더 좋은 방법을 찾아내는 생각 설계자예요.',['근거를 따져 판단해요','복잡한 문제를 나누어 생각해요','창의적인 해결책을 떠올려요'],'결정하기 전에 “좋은 점·아쉬운 점·궁금한 점”을 한 번씩 적어 보세요.'],
+   thinker:['생각하는 사람','Thinkers','#EEE6F8','근거를 따지고 더 좋은 방법을 찾아내는 생각 설계자예요.',['근거를 따져 판단해요','복잡한 문제를 나누어 생각해요','창의적인 해결책을 떠올려요'],'결정하기 전에 “좋은 점·아쉬운 점·궁금한 점”을 한 번씩 적어 보세요.'],
    communicator:['소통하는 사람','Communicators','#FCE3D8','말과 글, 그림으로 생각을 잘 전하고 친구 말에도 귀 기울이는 연결 고리예요.',['생각을 자신 있게 표현해요','친구 이야기를 끝까지 들어요','여러 방법으로 전달해요'],'오늘 읽은 책을 친구에게 30초로 소개해 보세요.'],
    principled:['원칙을 지키는 사람','Principled','#E3F3E9','정직하고 공정하게, 약속을 지키는 믿음직한 친구예요.',['정직하게 행동해요','공정함을 소중히 여겨요','내 행동에 책임을 져요'],'스스로 정한 약속 하나를 일주일 동안 지켜 보고 체크해 보세요.'],
    openminded:['열린 마음을 가진 사람','Open-minded','#FDE3EA','나와 다른 생각과 문화도 반갑게 받아들이는 마음 넓은 탐험가예요.',['다른 관점을 존중해요','새로운 문화를 즐겁게 배워요','내 생각도 기꺼이 바꿀 줄 알아요'],'평소 읽지 않던 나라나 문화의 책을 한 권 골라 보세요.'],
@@ -3362,6 +3362,15 @@ async function act(s){if(busy)return;target=null;TUT.ev('act:'+s.id);if(place&&(
     backTo=s.out||[s.x,s.z+.6,0];return go(s.id);}
   if(s.id==='exit'){return go('village',backTo||V.spawn);}
   if(s.act)return s.act();}
+(function(){if(!/[?&]to=test/.test(location.search))return;
+ const L=['건너뛰기','마을로 들어가기','나중에','좋아요!','좋아요','확인','닫기','알겠어요!'];let stage=0;const t0=Date.now();
+ const iv=setInterval(()=>{try{if(Date.now()-t0>90000){clearInterval(iv);return;}
+  const bs=[...document.querySelectorAll('button')].filter(b=>b.offsetParent&&!b.closest('.choices')&&!b.closest('.bubble')&&L.some(x=>b.textContent.trim().replace(/^[^가-힣]+/,'')===x));
+  if(stage===2){const n=bs.find(b=>b.textContent.trim()==='나중에');if(n)n.click();return;}
+  if(bs.length){bs[0].click();return;}
+  if(stage===0&&place&&PLACES.fortune){stage=1;busy=false;lockN=0;go('fortune');return;}
+  if(stage===1&&place===PLACES.fortune){const s=place.spots.find(s=>s.id!=='exit');if(s){stage=2;busy=false;lockN=0;setTimeout(()=>{busy=false;act(s);},1500);}}
+ }catch(e){}},800);})();
 addEventListener('keydown',e=>{devKick();if(e.target.closest&&e.target.closest('.tform'))return;
   if(DEV&&/^[1-8]$/.test(e.key)&&!busy){const ids=['village','museum','fortune','music','meal','info','shop','village'];go(ids[+e.key-1]);return;}
   if(DEV&&e.key==='n'&&!busy){const s=place.spots.find(s=>s.id==='npc');if(s)act(s);return;}
